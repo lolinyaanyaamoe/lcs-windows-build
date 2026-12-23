@@ -1,0 +1,4 @@
+setuptools==69.5.1
+PyQt5==5.15.4
+PyInstaller==6.3.0
+Pillow
